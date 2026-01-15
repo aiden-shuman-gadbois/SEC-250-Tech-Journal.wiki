@@ -1,5 +1,7 @@
-* Aiden's Tech Journal [SEC-250]
+# Aiden's Tech Journal [SEC-250]
 
-...
 
-* Topics: 
+ Topics: 
+* Notes
+* Assignments
+
