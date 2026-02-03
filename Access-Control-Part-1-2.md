@@ -5,10 +5,10 @@
 <img width="450" height="255" alt="{F66126D7-5153-448B-B8A8-1AB19014824C}" src="https://github.com/user-attachments/assets/5e061e50-e572-480a-a751-17f584aa65b7" />  
 
 3.  
-* Nad1  
+* (Nad1) This is the first neighbors screenshot, they only had access to read the file. When they went to write on it, they were prompted to create a save as, instead of editing the actual file.  
 <img width="1133" height="773" alt="{C49D681D-E5FF-40D7-914B-7663D1780CD8}" src="https://github.com/user-attachments/assets/95020ea6-cadd-4b02-ae76-e2e79db2eea5" />
   
-* Nad2  
+* (Nad2) This is the second neighbors screenshot, they had access to read AND write the file. When they went to write on it, they were able to save the file, thus editing the original file.    
 <img width="1131" height="808" alt="{9FC52E79-FAFB-47B7-B34B-08DA113BBD6C}" src="https://github.com/user-attachments/assets/7dc649f6-61b0-4e0e-ab7c-077a508fc0c1" />
   
 
