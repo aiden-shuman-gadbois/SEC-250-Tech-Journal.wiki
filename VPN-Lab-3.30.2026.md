@@ -33,16 +33,6 @@
 <img width="317" height="237" alt="{8D6F3AC3-61B2-4998-ABC7-1E182193BDB7}" src="https://github.com/user-attachments/assets/196f5ee2-c189-49a6-a410-47558c070d29" />  
   
   
-6. VPN Log  
-What time did the VPN tunnel come up? Find the line that shows that the interface was assigned the tunnel IP.  
-
-Search for the phrase “Initialization Sequence Completed”. What does this show about the tunnel state?  
-
-Find the bytes sent and received when the client and server pinged each other.  
-
-Disconnect the VPN. Find the log entries from the disconnection. What is the last log entry before the process exits?  
-
-On one of the machines, create another key and change the config file to use that key. What error message appears in the log when you use the wrong key? Where in the handshake does the authentication fail?  
-
+Apologies for the late submission
 
 
